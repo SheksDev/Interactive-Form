@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Playpen Sans', cursive;
+}
+
+main {
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 35px;
+  position: relative;
+}
+
+.context {
+  background-color: #ffffff;
+  max-width: 500px;
+  width: 100%;
+  padding: 25px;
+  box-shadow: 0px 0.2rem 0.5rem #c3b9b9;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 22px;
+  font-size: 25px;
+  color: gainsboro;
+}
+
+.content {
+  border: dashed 1px #DDA0DD;
+  border-radius: 5px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  /* margin: 16px 0; */
+  color: #DDA0DD;
+}
+
+div {
+  display: flex;
+  flex-direction: column;
+  margin: 10px 0;
+  /* color: #DDA0DD; */
+}
+
+input {
+  font-size: 13px;
+  padding: 6px;
+  border-radius: 5px;
+  border: gainsboro solid 1px;
+  /* color: gainsboro; */
+}
+
+input:focus {
+  outline: none;
+}
+
+button {
+  align-self: center;
+  padding: 10px 28px;
+  background-color: black;
+  border: none;
+  border-radius: 22px;
+  color: #DDA0DD;
+}
+
+label {
+  font-size: 12px;
+}
+
+.errorMsg {
+  color: red;
+  font-size: 10px;
+  display: none;
+}
+
+.error {
+  border: #e00b0b solid 2px;
+}
+
+.success {
+  border: #27a617 solid 2px;
+}
+
+.strength {
+  font-size: 10px;
+  display: none;
+}
+
+#errorPopUp,
+#successPopUp {
+  position: absolute;
+  display: flex;
+  z-index: 1000;
+  width: 100%;
+  height: 100dvh;
+  background-color: rgba(228, 228, 228, 0.2);
+  backdrop-filter: blur(2px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  display: none;
+}
+
+#errorPopUp .container, #successPopUp .container{
+  background-color: white;
+  box-shadow: 0px 0.2rem 0.5rem #c3b9b9;
+  max-width: 400px;
+  width: 100%;
+  height: 250px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#errorPopUp h2 {
+  color: #e00b0b;
+}
+
+#errorPopUp button {
+  margin-top: 18px;
+}
+
+#successPopUp h2 {
+  color: #27a617;
+}

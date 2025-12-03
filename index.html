@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+  <script src="https://kit.fontawesome.com/78f3f8b5a1.js" crossorigin="anonymous"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playpen+Sans:wght@100..800&display=swap');
+  </style>
+  <title>Interactive Form</title>
+</head>
+<body style="position: relative;">
+  <main>
+    <section class="context">
+      <h1>We'd Love to Hear From You</h1>
+      <form id="myForm" class="content">
+        <div>
+          <label for="name">Full name*</label>
+          <input type="text" id="name" placeholder="Enter your full name">
+          <small class="errorMsg"></small>
+        </div>
+
+        <div>
+          <label for="email">Email*</label>
+          <input type="email" id="email" placeholder="Enter your email address">
+          <small class="errorMsg">Invalid email address</small>
+        </div>
+
+        <div>
+          <label for="phone">Phone Number*</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number">
+          <small class="errorMsg"></small>
+        </div>
+
+        <div>
+          <label for="password">Password* (must be at least 8 characters with uppercase, number and special character)</label>
+          <input type="password" id="password" placeholder="Enter password">
+          <small class="errorMsg"></small>
+          <small class="strength"></small>
+        </div>
+
+        <div>
+          <label for="confirmPassword">Confirm Password*</label>
+          <input type="password" id="confirmPassword" placeholder="Confirm password">
+          <small class="errorMsg"></small>
+        </div>
+
+        <button type="submit" id="submit">Subscribe</button>
+      </form>
+    </section>
+
+    <section id="errorPopUp">
+      <div class="container">
+        <div>
+          <i class="fa-solid fa-circle-exclamation" style="color: #e00b0b; font-size: 40px;"></i>
+        </div>
+        <h2>Please correct errors!</h2>
+        <button>Ok</button>
+      </div>
+    </section>
+
+    <section id="successPopUp">
+      <div class="container">
+        <div>
+          <i class="fa-solid fa-circle-check" style="color: #27a617; font-size: 40px;"></i>
+        </div>
+        <h2>Thank you for subcribing!</h2>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
