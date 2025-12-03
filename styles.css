@@ -38,7 +38,6 @@ h1 {
   padding: 15px;
   display: flex;
   flex-direction: column;
-  /* margin: 16px 0; */
   color: #DDA0DD;
 }
 
@@ -46,7 +45,6 @@ div {
   display: flex;
   flex-direction: column;
   margin: 10px 0;
-  /* color: #DDA0DD; */
 }
 
 input {
@@ -54,7 +52,6 @@ input {
   padding: 6px;
   border-radius: 5px;
   border: gainsboro solid 1px;
-  /* color: gainsboro; */
 }
 
 input:focus {
@@ -132,4 +129,5 @@ label {
 
 #successPopUp h2 {
   color: #27a617;
+
 }
